@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peta Bahan Parfum Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="map-container">
+    <!-- Titik lokasi -->
+    <div class="marker" style="top: 45%; left: 17%;" onclick="showList('Sumatera')">📍</div>
+    <div class="marker" style="top: 59%; left: 35%;" onclick="showList('Jawa')">📍</div>
+    <div class="marker" style="top: 46%; left: 42%;" onclick="showList('Kalimantan')">📍</div>
+    <div class="marker" style="top: 48%; left: 56%;" onclick="showList('Sulawesi')">📍</div>
+    <div class="marker" style="top: 61.5%; left: 50%;" onclick="showList('Nusa Tenggara')">📍</div>
+    <div class="marker" style="top: 52%; left: 95%;" onclick="showList('Papua')">📍</div>
+  </div>
+
+  <!-- Overlay Popup -->
+  <div class="overlay" id="overlay">
+    <div class="popup" id="popup">
+      <h2 id="popup-title"></h2>
+      <ul id="popup-list"></ul>
+      <div id="popup-detail"></div>
+      <button class="close-btn" onclick="closePopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
